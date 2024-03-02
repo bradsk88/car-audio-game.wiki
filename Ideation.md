@@ -1,0 +1,1 @@
+This section contains early brainstorming about how the game will work.
